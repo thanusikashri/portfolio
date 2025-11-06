@@ -1,0 +1,422 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.index {
+    background-image: url("images/bg5.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    margin-bottom: 30px;
+}
+
+.index {
+    overflow-x: hidden;
+}
+
+.home {
+    float: left;
+    margin-left: 60px;
+}
+
+.contactt {
+    float: right;
+    margin-right: 30px;
+}
+
+.project {
+    float: right;
+    margin-right: 5px;
+}
+
+.skils {
+    float: right;
+    margin-right: 5px;
+}
+
+.aboutt {
+    float: right;
+    margin-right: 5px;
+}
+
+.nav ul li a .home {
+    background-color: #b67a7a;
+}
+.nav ul li a {
+    padding: 12px;
+    background-color: #6a6970;
+    border-radius: 8px;
+}
+
+.nav ul li a:hover {
+    background-color: rgb(148, 147, 145);
+    border-radius: 8px;
+}
+
+ul li a {
+    font-size: larger;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+ul li {
+    display: inline;
+}
+
+.nav {
+    width: 100%;
+}
+
+.nav {
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-left: 200px;
+    background: linear-gradient(to right, #07464e, #382688, #100840, #02150d, #03696d);
+    text-shadow: 5px 4px 7px rgba(0,0,0,0.4);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate 2.3s linear infinite;
+}
+
+@keyframes animate {
+    to {
+        background-position: 200%;
+    }
+}
+
+.hero p {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-left: 200px;
+}
+
+.bit {
+    margin-top: 40px;
+}
+
+#expo {
+    font-size: 35px;
+    margin-top: 30px;
+    background: linear-gradient(to right, #000000, #033742, #25464b, #090332, #095360);
+    text-shadow: 5px 4px 7px rgba(0,0,0,0.4);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate 2.3s linear infinite;
+}
+
+.me {
+    float: left;
+    border-radius: 50px;
+    margin-left: 200px;
+    box-shadow: 0 10px 30px;
+}
+
+.me:hover {
+    transform: scale(1.1);
+    transition: 2s;
+    opacity: 0.9;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-image: url("images/bg4.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    margin-bottom: 30px;
+}
+
+.para {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-top: 40px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-left: 150px;
+}
+
+.para1 {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-top: 40px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-left: 180px;
+}
+
+.abt h1 {
+    font-size: 50px;
+    margin-left: 200px;
+    margin-top: 10px;
+    font-weight: 700;
+    text-shadow: 5px 7px 5px rgba(0,0,0,0.4);
+    background: linear-gradient(to right, rgb(17, 98, 88), black, rgb(43, 72, 130), rgb(34, 139, 155), rgb(50, 121, 136));
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate 2.3s linear infinite;
+}
+
+.abt h1:hover {
+    transform: rotateY(360deg);
+    transition: 4s;
+}
+
+.scl {
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+    justify-content: center;
+    margin-left: 400px;
+    margin-top: 60px;
+    line-height: 1.5;   
+    margin-left: 180px;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill {
+    padding: 20px;
+    margin-left: 180px;
+    margin-top: 40px;
+    max-width: 120px;
+    padding-bottom: 30px;
+    display: flex;
+    border-radius: 12px;
+    font-weight: 700;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 50px;
+    transition: transform 0.3s ease;
+}
+
+.skill:hover {
+    background-color: rgb(119, 192, 194);
+    color: #021c12;
+    transform: translateY(5px);
+}
+
+.skill p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.skills h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    margin-left: 50px;
+    padding: 10px;
+    border-radius: 20px;
+    color: #27a8a6;
+    background-color: black;
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+.skills h1:hover {
+    background-color: #27a8a6;
+    color: black;
+}
+
+.skills {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-image: url("images/bg6.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    margin-bottom: 30px;
+}
+
+.projects {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("images/bg1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.skill {
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+.projects {
+    padding: 70px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.projects h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 48px;
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.project-card {
+    background: rgb(188, 210, 232);
+    border-radius: 12px;
+    box-shadow: 0 10px 50px;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-15px);
+    background-color: #a5c7d6;
+}
+
+.project-card img {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.project-card p {
+    font-size: 18px;
+}
+
+.project-card h3 {
+    font-size: 20px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin: 15px;
+    padding: 15px;
+    background: #838686;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+    color: #000000;
+    font-weight: 600;
+}
+
+.project-card a:hover {
+    background: #a3a8a6;
+}
+.contact {
+  padding: 50px;
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.contact-info p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.contact-info a {
+  color: #01336b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.social img {
+    padding: 10px;
+    border-radius: 40px;
+}
+
+.projects h1 {
+    margin-right: 60px;
+    text-shadow: 5px 2px 10px rgba(0,0,0,0.6);
+    background: linear-gradient(5deg, darkblue, #000, darkblue, #000, darkblue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bolder;
+}
+
+.contact {
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-top: 20px;
+}
+
+.project-card {
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+body {
+    background-color: #cbf5f9d1;
+}
